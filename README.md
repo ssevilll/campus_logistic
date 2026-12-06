@@ -5,9 +5,6 @@
 
 - Group: 10
 - Language: C++17
-- Sevil Babayeva — 23860
-- Nargiz Mammadzada — 8966
-- Ilaha Mustafazada — 23470
 
 
 ## Build and run
